@@ -38,36 +38,36 @@
 		<meta property="file-as" refines="#fulltitle">The Scarlet Letter</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Adultery--Fiction</dc:subject>
-		<dc:subject id="subject-2">Historical fiction</dc:subject>
-		<dc:subject id="subject-3">Revenge--Fiction</dc:subject>
-		<dc:subject id="subject-4">Psychological fiction</dc:subject>
-		<dc:subject id="subject-5">Married women--Fiction</dc:subject>
-		<dc:subject id="subject-6">Clergy--Fiction</dc:subject>
-		<dc:subject id="subject-7">Triangles (Interpersonal relations)--Fiction</dc:subject>
-		<dc:subject id="subject-8">Illegitimate children--Fiction</dc:subject>
-		<dc:subject id="subject-9">Women immigrants--Fiction</dc:subject>
-		<dc:subject id="subject-10">Puritans--Fiction</dc:subject>
-		<dc:subject id="subject-11">Boston (Mass.)--History--Colonial period, ca. 1600-1775--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2007100578</meta>
+		<dc:subject id="subject-2">Historical fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85061165</meta>
+		<dc:subject id="subject-3">Revenge--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008110358</meta>
+		<dc:subject id="subject-4">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85108438</meta>
+		<dc:subject id="subject-5">Married women--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008107257</meta>
+		<dc:subject id="subject-6">Clergy--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh85026951</meta>
+		<dc:subject id="subject-7">Triangles (Interpersonal relations)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008112615</meta>
+		<dc:subject id="subject-8">Illegitimate children--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008104232</meta>
+		<dc:subject id="subject-9">Women immigrants--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008113496</meta>
+		<dc:subject id="subject-10">Puritans--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2008109368</meta>
+		<dc:subject id="subject-11">Boston (Mass.)--History--Colonial period, ca. 1600-1775--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">sh2008114447</meta>
 		<meta property="schema:genre">Fiction</meta>
